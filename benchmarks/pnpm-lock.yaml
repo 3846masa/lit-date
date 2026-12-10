@@ -24,8 +24,8 @@ dependencies:
     specifier: 4.2.3
     version: 4.2.3
   formatoid:
-    specifier: 1.2.5
-    version: 1.2.5
+    specifier: 1.2.6
+    version: 1.2.6
   lit-date:
     specifier: 1.0.5
     version: 1.0.5
@@ -738,8 +738,8 @@ packages:
         optional: true
     dev: true
 
-  /formatoid@1.2.5:
-    resolution: {integrity: sha512-ADuqDTwrQd0800jF0G6tL3mWwO8aGStjypqvrwkhTnoQc2fD1hc9reGtrMiRmWK7ti1n2NUfy+6WKfJ+AJUsvA==}
+  /formatoid@1.2.6:
+    resolution: {integrity: sha512-MrliwtcYrQipK9uLKC4At9mZri+Gg+WJ3Z1qvLt1S1PKgF8NL+FLLPucqqPoCCUrAiIRKivyQLOGqGp4IVG53g==}
     dependencies:
       days: 1.1.1
       fillo: 1.0.14
