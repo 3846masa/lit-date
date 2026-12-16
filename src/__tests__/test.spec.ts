@@ -1,10 +1,10 @@
-import { afterEach, expect, jest, test } from '@jest/globals';
+import { afterEach, expect, test, vi } from 'vitest';
 
 import type { DateProxy } from '../';
 import fdate from '../';
 
 afterEach(() => {
-  jest.restoreAllMocks();
+  vi.restoreAllMocks();
 });
 
 test('year', () => {
@@ -105,15 +105,15 @@ test('milliSecond', () => {
 
 test('TimeZone', () => {
   const date = new Date();
-  jest.spyOn(Date.prototype, 'getTimezoneOffset').mockReturnValue(-540);
+  vi.spyOn(Date.prototype, 'getTimezoneOffset').mockReturnValue(-540);
   expect(fdate`${'Z'}`(date)).toBe('+09:00');
   expect(fdate`${'ZZ'}`(date)).toBe('+0900');
 
-  jest.spyOn(Date.prototype, 'getTimezoneOffset').mockReturnValue(+660);
+  vi.spyOn(Date.prototype, 'getTimezoneOffset').mockReturnValue(660);
   expect(fdate`${'Z'}`(date)).toBe('-11:00');
   expect(fdate`${'ZZ'}`(date)).toBe('-1100');
 
-  jest.spyOn(Date.prototype, 'getTimezoneOffset').mockReturnValue(0);
+  vi.spyOn(Date.prototype, 'getTimezoneOffset').mockReturnValue(0);
   expect(fdate`${'Z'}`(date)).toBe('Z');
   expect(fdate`${'ZZ'}`(date)).toBe('Z');
 });
