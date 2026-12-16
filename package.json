@@ -23,8 +23,9 @@
   "scripts": {
     "prebuild": "pnpm run clean",
     "build": "pnpm run \"/^build:.*/\"",
-    "build:rollup": "rollup -c rollup.config.mjs",
-    "clean": "rimraf lib",
+    "build:rolldown": "rolldown -c rolldown.config.mts",
+    "build:types": "tsc -p tsconfig.build.json",
+    "clean": "rm -rf lib",
     "format": "pnpm run --sequential \"/^format:.*/\"",
     "format:eslint": "eslint --fix .",
     "format:prettier": "prettier --write .",
@@ -35,23 +36,17 @@
     "prepublish": "pnpm run build",
     "pretest": "pnpm run build",
     "test": "pnpm run \"/^test:.*/\"",
-    "test:jest": "jest --coverage",
-    "test:size-limit": "size-limit"
+    "test:size-limit": "size-limit",
+    "test:vitest": "vitest run --coverage"
   },
   "devDependencies": {
-    "@3846masa/configs": "github:3846masa/configs#08ba2a3a3e0ec72be611e397595c56a5292ac4c9",
-    "@jest/globals": "30.5.2",
-    "@rollup/plugin-terser": "1.1.0",
-    "@rollup/plugin-typescript": "12.4.0",
-    "@size-limit/file": "12.1.0",
-    "@types/eslint": "9.6.1",
-    "jest": "30.5.2",
-    "rimraf": "6.1.4",
-    "rollup": "4.70.2",
-    "size-limit": "12.1.0",
-    "ts-jest": "29.4.15",
-    "ts-node": "10.9.2",
-    "typescript": "5.9.3"
+    "@3846masa/configs": "github:3846masa/configs#29ee64ce8d8ffd0eb8bd5fdf1059576689ecfa0c",
+    "@size-limit/file": "14.3.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "rolldown": "1.5.0",
+    "size-limit": "14.3.0",
+    "typescript": "6.0.3",
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@10.34.9",
   "size-limit": [

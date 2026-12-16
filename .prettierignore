@@ -2,3 +2,4 @@
 /coverage
 *.yml
 *.yaml
+/benchmarks/results
