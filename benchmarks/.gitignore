@@ -1,2 +1,5 @@
 /tmp
 /results/*.png
+/.vitest
+/results/*.json
+/results/*.svg

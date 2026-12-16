@@ -2,10 +2,21 @@
   "name": "benchmarks",
   "private": true,
   "scripts": {
-    "benchmark": "karma start"
+    "benchmark": "pnpm run clean && pnpm run --parallel \"/^benchmark:.*/\" && pnpm run render",
+    "benchmark:chromium": "vitest bench --project=chromium --reporter=json --outputFile=results/chromium.json",
+    "benchmark:firefox": "vitest bench --project=firefox --reporter=json --outputFile=results/firefox.json",
+    "benchmark:webkit": "vitest bench --project=webkit --reporter=json --outputFile=results/webkit.json",
+    "clean": "rm -rf results",
+    "render": "node scripts/render-svg.mjs",
+    "size": "node scripts/render-size.mjs"
   },
   "dependencies": {
+    "@date-fns/tz": "1.5.0",
+    "@js-joda/core": "6.3.2",
+    "@js-temporal/polyfill": "0.5.1",
     "cdate": "0.0.7",
+    "d3-time-format": "4.1.1",
+    "date-and-time": "4.9.0",
     "date-fns": "4.4.0",
     "date-format": "4.0.14",
     "dateformat": "5.0.5",
@@ -15,19 +26,22 @@
     "lit-date": "1.0.5",
     "luxon": "3.7.2",
     "moment": "2.31.0",
+    "moment-timezone": "0.6.6",
+    "spacetime": "7.19.0",
+    "strftime": "0.10.3",
+    "temporal-polyfill": "1.0.9",
     "time-stamp": "2.2.0",
     "tinydate": "1.3.0",
     "tinytime": "0.2.6"
   },
   "devDependencies": {
-    "benchmark": "2.1.4",
-    "karma": "6.4.4",
-    "karma-benchmark": "1.0.4",
-    "karma-benchmark-plotly-reporter": "1.0.0",
-    "karma-benchmarkjs-reporter": "1.0.0",
-    "karma-chrome-launcher": "3.2.0",
-    "karma-firefox-launcher": "2.1.3",
-    "karma-webpack": "5.0.1",
-    "webpack": "5.113.0"
+    "@vitest/browser": "^5.1.2",
+    "@vitest/browser-playwright": "^5.1.2",
+    "esbuild": "0.28.2",
+    "htm": "3.1.1",
+    "playwright": "1.66.0",
+    "vitest": "^5.1.2",
+    "xast-util-to-xml": "4.0.0",
+    "xastscript": "4.0.1"
   }
 }
