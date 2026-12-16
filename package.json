@@ -40,7 +40,7 @@
     "test:vitest": "vitest run --coverage"
   },
   "devDependencies": {
-    "@3846masa/configs": "github:3846masa/configs#29ee64ce8d8ffd0eb8bd5fdf1059576689ecfa0c",
+    "@3846masa/configs": "github:3846masa/configs#7d04cb25923910895342f36751d29386812720e8",
     "@size-limit/file": "14.3.0",
     "@vitest/coverage-v8": "^5.1.2",
     "rolldown": "1.5.0",
