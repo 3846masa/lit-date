@@ -24,8 +24,8 @@ importers:
         specifier: 4.1.1
         version: 4.1.1
       date-and-time:
-        specifier: 4.9.0
-        version: 4.9.0
+        specifier: 4.9.1
+        version: 4.9.1
       date-fns:
         specifier: 4.4.0
         version: 4.4.0
@@ -477,8 +477,8 @@ packages:
     resolution: {integrity: sha512-Ze7rjrhMzdeulh0/hjcfFj7XLAHOfowtEMfsoG6DU866HPynQNW7Wfen6hzXcqKTv8XzxvF6Hzr5XD6bMHr2ug==}
     engines: {node: '>=12'}
 
-  date-and-time@4.9.0:
-    resolution: {integrity: sha512-KrMhwRSX0eXu0kvqo7IOXm80df7ZCL+mu1s6gnc+dJP/VDdOAxZPNEsfJJdtlbU59wWEwTyABlMRBns0zZ37zw==}
+  date-and-time@4.9.1:
+    resolution: {integrity: sha512-QG2Z67SRDlh6uE4wSBeVt1xagu9ol1EaDk+3gUS8HD+BHCOhLZqVV6y/0q4ADvI/1CznMfwpg8tAlsuNcNlJyQ==}
     engines: {node: '>=18'}
 
   date-fns@4.4.0:
@@ -1136,7 +1136,7 @@ snapshots:
     dependencies:
       d3-array: 3.2.5
 
-  date-and-time@4.9.0: {}
+  date-and-time@4.9.1: {}
 
   date-fns@4.4.0: {}
 
