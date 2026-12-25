@@ -42,7 +42,7 @@
   "devDependencies": {
     "@3846masa/configs": "github:3846masa/configs#52e50c055a0c969df109042d2e1fe4d24966cbb2",
     "@size-limit/file": "14.3.0",
-    "@typescript/native": "npm:typescript@7.0.2",
+    "@typescript/native": "npm:typescript@7.1.2",
     "@vitest/coverage-v8": "^5.1.2",
     "jiti": "2.7.0",
     "rolldown": "1.5.1",
