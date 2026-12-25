@@ -27,7 +27,7 @@
     "luxon": "3.7.2",
     "moment": "2.31.0",
     "moment-timezone": "0.6.6",
-    "spacetime": "7.19.0",
+    "spacetime": "7.20.0",
     "strftime": "0.10.3",
     "temporal-polyfill": "1.0.9",
     "time-stamp": "2.2.0",
