@@ -40,7 +40,7 @@
     "test:vitest": "vitest run --coverage"
   },
   "devDependencies": {
-    "@3846masa/configs": "github:3846masa/configs#3f1e88a381f22d3effdd7e6630c445abe3553879",
+    "@3846masa/configs": "github:3846masa/configs#e36ffab4cb2023a9bf82b1fef52e5978c54256e6",
     "@size-limit/file": "14.3.0",
     "@typescript/native": "npm:typescript@7.1.2",
     "@vitest/coverage-v8": "^5.1.2",
